@@ -1,1 +1,3 @@
 v0.1 - Honestly, there are so many right now... Exceptions handling, a working "addgame" interface...
+
+v0.2 - Finish config creator interface and make it communicate with the addgame interface
